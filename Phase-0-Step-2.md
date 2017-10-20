@@ -9,4 +9,4 @@ Client:<br/>
 ![](https://github.com/parthi2929/awesome-socket-io/blob/master/demo/Phase0_Step2_Client_1.png)
 
 Demo: <br/>
-<img src=https://github.com/parthi2929/awesome-socket-io/blob/master/demo/Phase0_Step2_Demo.gif width=1000px>
+<img src=https://github.com/parthi2929/awesome-socket-io/blob/master/demo/Phase0_Step2_Demo.gif width=100%>
