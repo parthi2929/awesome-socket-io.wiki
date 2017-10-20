@@ -1,2 +1,2 @@
-Github Wiki Reference:<br />
+Github Wiki Reference: 
 https://guides.github.com/features/wikis/
